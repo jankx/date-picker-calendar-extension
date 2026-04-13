@@ -1,0 +1,12 @@
+{
+    "name": "@jankx/date-picker-calendar",
+    "version": "1.0.0",
+    "description": "Date Picker Calendar Block",
+    "devDependencies": {
+        "@wordpress/scripts": "^30.23.0"
+    },
+    "scripts": {
+        "build": "wp-scripts build",
+        "start": "wp-scripts start"
+    }
+}

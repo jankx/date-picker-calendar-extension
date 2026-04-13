@@ -1,0 +1,14 @@
+{
+    "name": "Date Picker Calendar Block",
+    "version": "1.0.0",
+    "description": "Provides Date Picker Calendar block.",
+    "author": "Jankx",
+    "extension_id": "date-picker-calendar",
+    "caller": {
+        "file": "DatePickerCalendarExtension.php",
+        "class": "Jankx\\Extensions\\DatePickerCalendar\\DatePickerCalendarExtension",
+        "method": "init"
+    },
+    "auto_activate": true,
+    "enabled": true
+}
