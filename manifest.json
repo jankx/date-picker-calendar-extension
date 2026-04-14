@@ -1,6 +1,6 @@
 {
     "name": "Date Picker Calendar Block",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Provides Date Picker Calendar block.",
     "author": "Jankx",
     "extension_id": "date-picker-calendar",
